@@ -27,3 +27,4 @@ npm test
 ```
 
 GitHub Actions는 타입 검사 다음에 `npm test`를 실행하고, 테스트가 통과한 경우에만 빌드·배포를 계속합니다.
+CI Pull Request 자동 실행 확인용 브랜치입니다.
